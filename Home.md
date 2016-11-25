@@ -13,4 +13,6 @@ _**Thành viên:**_
 
 ![my image](https://help.github.com/assets/images/site/be-social.gif)
 
+[Lớp mã nguồn mở - KHTN - 2016](https://www.facebook.com/groups/1104937546255264/)
+
 ***
