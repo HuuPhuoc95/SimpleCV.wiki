@@ -11,4 +11,6 @@ _**Thành viên:**_
 * Huỳnh Kim Thiên Ngọc - 1312385
 * Nguyễn Quốc Đạt - 1312124
 
+![my image](https://help.github.com/assets/images/site/be-social.gif)
+
 ***
